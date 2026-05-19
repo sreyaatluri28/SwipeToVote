@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/loadingscreen.tsx","./src/components/progressring.tsx","./src/components/pulltoresults.tsx","./src/components/resultsview.tsx","./src/components/swipecard.tsx","./src/components/swipedeck.tsx","./src/hooks/useswipegesture.ts"],"version":"5.9.3"}

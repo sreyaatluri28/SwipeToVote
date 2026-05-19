@@ -1,0 +1,93 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Night-market palette */
+  --bg: #14100e;
+  --bg-elevated: #1c1613;
+  --surface: #241c18;
+  --surface-2: #2f241f;
+  --surface-glass: rgba(36, 28, 24, 0.72);
+  --text: #fff8f2;
+  --text-soft: #e8d9ce;
+  --muted: #a89488;
+  --yes: #3dd68c;
+  --yes-glow: rgba(61, 214, 140, 0.45);
+  --yes-dim: rgba(61, 214, 140, 0.18);
+  --no: #ff6b6b;
+  --no-glow: rgba(255, 107, 107, 0.4);
+  --no-dim: rgba(255, 107, 107, 0.18);
+  --accent: #ff9f43;
+  --accent-2: #ff6b35;
+  --gold: #ffc857;
+  --radius: 24px;
+  --radius-sm: 14px;
+  --shadow-card: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --font-display: "Fraunces", Georgia, serif;
+  --font-ui: "Outfit", system-ui, sans-serif;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --ease-spring: cubic-bezier(0.34, 1.25, 0.64, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-ui);
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  touch-action: manipulation;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(255, 159, 67, 0.14), transparent 55%),
+    radial-gradient(ellipse 60% 40% at 100% 100%, rgba(255, 107, 53, 0.08), transparent 50%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  z-index: 0;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+button {
+  font: inherit;
+  border: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: rgba(255, 159, 67, 0.35);
+}
