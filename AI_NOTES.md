@@ -1,6 +1,6 @@
 # AI Usage Reflection
 
-## What Cursor / Claude wrote end-to-end
+## What Cursor  wrote end-to-end
 
 - Initial monorepo scaffolding (`package.json`, server/client configs)
 - Express routes, JSON store, and seed generator script

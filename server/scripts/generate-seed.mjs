@@ -141,7 +141,7 @@ const items = all.map(([id, label, description], i) => ({
   id,
   label,
   description,
-  image_url: `https://picsum.photos/seed/${encodeURIComponent(id)}/400/500`,
+  image_url: `https://loremflickr.com/400/500/food?lock=${i}`,
 }));
 
 const out = path.join(__dirname, "..", "data", "seed-items.json");

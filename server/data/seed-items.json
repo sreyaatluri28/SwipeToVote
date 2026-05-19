@@ -3,750 +3,750 @@
     "id": "tacos-al-pastor",
     "label": "Tacos al Pastor",
     "description": "Marinated pork with pineapple on corn tortillas — Mexico City classic.",
-    "image_url": "https://picsum.photos/seed/tacos-al-pastor/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=0"
   },
   {
     "id": "ramen-tonkotsu",
     "label": "Tonkotsu Ramen",
     "description": "Rich pork-bone broth, soft egg, and springy noodles from Fukuoka.",
-    "image_url": "https://picsum.photos/seed/ramen-tonkotsu/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=1"
   },
   {
     "id": "pad-thai",
     "label": "Pad Thai",
     "description": "Sweet-sour rice noodles with tamarind, peanuts, and lime.",
-    "image_url": "https://picsum.photos/seed/pad-thai/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=2"
   },
   {
     "id": "croissant",
     "label": "Butter Croissant",
     "description": "Flaky laminated pastry — best warm from a Parisian boulangerie.",
-    "image_url": "https://picsum.photos/seed/croissant/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=3"
   },
   {
     "id": "bibimbap",
     "label": "Bibimbap",
     "description": "Korean rice bowl with vegetables, gochujang, and a sunny egg.",
-    "image_url": "https://picsum.photos/seed/bibimbap/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=4"
   },
   {
     "id": "poutine",
     "label": "Classic Poutine",
     "description": "Fries drowned in gravy and squeaky cheese curds — Quebec comfort.",
-    "image_url": "https://picsum.photos/seed/poutine/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=5"
   },
   {
     "id": "dim-sum-shumai",
     "label": "Shumai Dumplings",
     "description": "Steamed pork and shrimp dumplings in bamboo baskets.",
-    "image_url": "https://picsum.photos/seed/dim-sum-shumai/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=6"
   },
   {
     "id": "falafel-wrap",
     "label": "Falafel Wrap",
     "description": "Crispy chickpea fritters, tahini, and pickles in warm pita.",
-    "image_url": "https://picsum.photos/seed/falafel-wrap/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=7"
   },
   {
     "id": "ceviche",
     "label": "Peruvian Ceviche",
     "description": "Citrus-cured fish with red onion, corn, and sweet potato.",
-    "image_url": "https://picsum.photos/seed/ceviche/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=8"
   },
   {
     "id": "jollof-rice",
     "label": "Jollof Rice",
     "description": "Smoky West African tomato rice — party food at its finest.",
-    "image_url": "https://picsum.photos/seed/jollof-rice/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=9"
   },
   {
     "id": "pho-bo",
     "label": "Phở Bò",
     "description": "Vietnamese beef noodle soup with star anise and fresh herbs.",
-    "image_url": "https://picsum.photos/seed/pho-bo/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=10"
   },
   {
     "id": "arepas",
     "label": "Cheese Arepas",
     "description": "Griddled corn cakes stuffed with queso — Colombian staple.",
-    "image_url": "https://picsum.photos/seed/arepas/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=11"
   },
   {
     "id": "schnitzel",
     "label": "Wiener Schnitzel",
     "description": "Breaded veal cutlet with lemon and potato salad.",
-    "image_url": "https://picsum.photos/seed/schnitzel/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=12"
   },
   {
     "id": "moussaka",
     "label": "Greek Moussaka",
     "description": "Layered eggplant, spiced meat, and béchamel bake.",
-    "image_url": "https://picsum.photos/seed/moussaka/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=13"
   },
   {
     "id": "injera-platter",
     "label": "Injera Platter",
     "description": "Spongy teff flatbread with wats — Ethiopian communal meal.",
-    "image_url": "https://picsum.photos/seed/injera-platter/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=14"
   },
   {
     "id": "bao-pork",
     "label": "Pork Belly Bao",
     "description": "Steamed buns with braised pork, pickles, and hoisin.",
-    "image_url": "https://picsum.photos/seed/bao-pork/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=15"
   },
   {
     "id": "empanada",
     "label": "Beef Empanada",
     "description": "Golden baked pastry filled with seasoned beef — Argentina.",
-    "image_url": "https://picsum.photos/seed/empanada/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=16"
   },
   {
     "id": "fish-chips",
     "label": "Fish & Chips",
     "description": "Beer-battered cod with malt vinegar and thick chips.",
-    "image_url": "https://picsum.photos/seed/fish-chips/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=17"
   },
   {
     "id": "hummus-bowl",
     "label": "Hummus Bowl",
     "description": "Creamy chickpea dip with olive oil, sumac, and warm pita.",
-    "image_url": "https://picsum.photos/seed/hummus-bowl/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=18"
   },
   {
     "id": "laksa",
     "label": "Curry Laksa",
     "description": "Coconut curry noodle soup — Peranakan street food icon.",
-    "image_url": "https://picsum.photos/seed/laksa/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=19"
   },
   {
     "id": "pierogi",
     "label": "Potato Pierogi",
     "description": "Polish dumplings with onion butter and sour cream.",
-    "image_url": "https://picsum.photos/seed/pierogi/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=20"
   },
   {
     "id": "banh-mi",
     "label": "Bánh Mì",
     "description": "Vietnamese baguette with pâté, pickles, and grilled pork.",
-    "image_url": "https://picsum.photos/seed/banh-mi/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=21"
   },
   {
     "id": "shawarma",
     "label": "Chicken Shawarma",
     "description": "Spit-roasted meat, garlic sauce, and pickles in flatbread.",
-    "image_url": "https://picsum.photos/seed/shawarma/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=22"
   },
   {
     "id": "okonomiyaki",
     "label": "Okonomiyaki",
     "description": "Savory Japanese cabbage pancake with bonito flakes.",
-    "image_url": "https://picsum.photos/seed/okonomiyaki/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=23"
   },
   {
     "id": "goulash",
     "label": "Hungarian Goulash",
     "description": "Paprika-spiced beef stew with dumplings or bread.",
-    "image_url": "https://picsum.photos/seed/goulash/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=24"
   },
   {
     "id": "acai-bowl",
     "label": "Açaí Bowl",
     "description": "Frozen berry purée topped with granola and tropical fruit.",
-    "image_url": "https://picsum.photos/seed/acai-bowl/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=25"
   },
   {
     "id": "churros",
     "label": "Churros con Chocolate",
     "description": "Cinnamon sugar sticks dipped in thick hot chocolate.",
-    "image_url": "https://picsum.photos/seed/churros/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=26"
   },
   {
     "id": "samosa",
     "label": "Vegetable Samosa",
     "description": "Triangular pastry with spiced potatoes and peas.",
-    "image_url": "https://picsum.photos/seed/samosa/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=27"
   },
   {
     "id": "poke-bowl",
     "label": "Ahi Poke Bowl",
     "description": "Hawaiian raw tuna over rice with soy and sesame.",
-    "image_url": "https://picsum.photos/seed/poke-bowl/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=28"
   },
   {
     "id": "tamales",
     "label": "Chicken Tamales",
     "description": "Masa steamed in corn husks with salsa verde.",
-    "image_url": "https://picsum.photos/seed/tamales/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=29"
   },
   {
     "id": "borscht",
     "label": "Ukrainian Borscht",
     "description": "Beet soup with dill sour cream — hearty and bright.",
-    "image_url": "https://picsum.photos/seed/borscht/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=30"
   },
   {
     "id": "kottu-roti",
     "label": "Kottu Roti",
     "description": "Sri Lankan chopped flatbread stir-fry on a steel griddle.",
-    "image_url": "https://picsum.photos/seed/kottu-roti/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=31"
   },
   {
     "id": "manti",
     "label": "Turkish Manti",
     "description": "Tiny lamb dumplings with yogurt and chili butter.",
-    "image_url": "https://picsum.photos/seed/manti/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=32"
   },
   {
     "id": "nsima",
     "label": "Nsima & Relish",
     "description": "Maize porridge with vegetable or fish relish — Malawi.",
-    "image_url": "https://picsum.photos/seed/nsima/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=33"
   },
   {
     "id": "roti-canai",
     "label": "Roti Canai",
     "description": "Flaky Malaysian flatbread with dhal curry dip.",
-    "image_url": "https://picsum.photos/seed/roti-canai/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=34"
   },
   {
     "id": "sushi-nigiri",
     "label": "Salmon Nigiri",
     "description": "Hand-pressed rice topped with fresh salmon slice.",
-    "image_url": "https://picsum.photos/seed/sushi-nigiri/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=35"
   },
   {
     "id": "gambas-al-ajillo",
     "label": "Gambas al Ajillo",
     "description": "Sizzling garlic shrimp in olive oil — Spanish tapas.",
-    "image_url": "https://picsum.photos/seed/gambas-al-ajillo/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=36"
   },
   {
     "id": "khachapuri",
     "label": "Adjarian Khachapuri",
     "description": "Cheese bread boat with egg yolk and butter — Georgia.",
-    "image_url": "https://picsum.photos/seed/khachapuri/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=37"
   },
   {
     "id": "bobotie",
     "label": "Bobotie",
     "description": "South African spiced mince bake with egg custard topping.",
-    "image_url": "https://picsum.photos/seed/bobotie/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=38"
   },
   {
     "id": "cevapi",
     "label": "Ćevapi",
     "description": "Grilled Balkan minced meat sausages with ajvar.",
-    "image_url": "https://picsum.photos/seed/cevapi/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=39"
   },
   {
     "id": "tom-yum",
     "label": "Tom Yum Goong",
     "description": "Thai hot-sour soup with lemongrass and prawns.",
-    "image_url": "https://picsum.photos/seed/tom-yum/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=40"
   },
   {
     "id": "pierogi-sweet",
     "label": "Sweet Cheese Pierogi",
     "description": "Dessert dumplings with farmer cheese and berries.",
-    "image_url": "https://picsum.photos/seed/pierogi-sweet/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=41"
   },
   {
     "id": "katsu-curry",
     "label": "Katsu Curry",
     "description": "Crispy pork cutlet over Japanese curry rice.",
-    "image_url": "https://picsum.photos/seed/katsu-curry/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=42"
   },
   {
     "id": "elote",
     "label": "Mexican Elote",
     "description": "Grilled corn slathered in mayo, cotija, and chili.",
-    "image_url": "https://picsum.photos/seed/elote/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=43"
   },
   {
     "id": "baklava",
     "label": "Pistachio Baklava",
     "description": "Honey-soaked phyllo layers with nuts — Ottoman sweet.",
-    "image_url": "https://picsum.photos/seed/baklava/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=44"
   },
   {
     "id": "feijoada",
     "label": "Feijoada",
     "description": "Brazilian black bean stew with pork — weekend tradition.",
-    "image_url": "https://picsum.photos/seed/feijoada/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=45"
   },
   {
     "id": "khinkali",
     "label": "Khinkali",
     "description": "Georgian soup dumplings eaten by the twisted top knot.",
-    "image_url": "https://picsum.photos/seed/khinkali/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=46"
   },
   {
     "id": "sate-ayam",
     "label": "Chicken Satay",
     "description": "Indonesian skewers with peanut sauce and cucumber.",
-    "image_url": "https://picsum.photos/seed/sate-ayam/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=47"
   },
   {
     "id": "tortilla-espanola",
     "label": "Tortilla Española",
     "description": "Spanish potato onion omelet served at room temp.",
-    "image_url": "https://picsum.photos/seed/tortilla-espanola/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=48"
   },
   {
     "id": "lobster-roll",
     "label": "Maine Lobster Roll",
     "description": "Buttered lobster on a split-top bun.",
-    "image_url": "https://picsum.photos/seed/lobster-roll/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=49"
   },
   {
     "id": "bunny-chow",
     "label": "Bunny Chow",
     "description": "Hollowed bread loaf filled with Durban curry.",
-    "image_url": "https://picsum.photos/seed/bunny-chow/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=50"
   },
   {
     "id": "mofongo",
     "label": "Mofongo",
     "description": "Mashed fried plantains with garlic pork — Puerto Rico.",
-    "image_url": "https://picsum.photos/seed/mofongo/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=51"
   },
   {
     "id": "khoresh",
     "label": "Fesenjan",
     "description": "Persian pomegranate walnut stew over rice.",
-    "image_url": "https://picsum.photos/seed/khoresh/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=52"
   },
   {
     "id": "pupusas",
     "label": "Pupusas",
     "description": "El Salvador stuffed corn cakes with curtido slaw.",
-    "image_url": "https://picsum.photos/seed/pupusas/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=53"
   },
   {
     "id": "sarma",
     "label": "Stuffed Cabbage Rolls",
     "description": "Rice and meat wrapped in sour cabbage leaves.",
-    "image_url": "https://picsum.photos/seed/sarma/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=54"
   },
   {
     "id": "khao-soi",
     "label": "Khao Soi",
     "description": "Northern Thai coconut curry egg noodles with crunch.",
-    "image_url": "https://picsum.photos/seed/khao-soi/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=55"
   },
   {
     "id": "halloumi-salad",
     "label": "Halloumi Salad",
     "description": "Grilled salty cheese with watermelon and mint.",
-    "image_url": "https://picsum.photos/seed/halloumi-salad/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=56"
   },
   {
     "id": "takoyaki",
     "label": "Takoyaki",
     "description": "Osaka octopus balls with takoyaki sauce and bonito.",
-    "image_url": "https://picsum.photos/seed/takoyaki/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=57"
   },
   {
     "id": "pav-bhaji",
     "label": "Pav Bhaji",
     "description": "Spiced mashed vegetable mash with buttered bread rolls.",
-    "image_url": "https://picsum.photos/seed/pav-bhaji/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=58"
   },
   {
     "id": "cachapa",
     "label": "Cachapa",
     "description": "Sweet corn pancake with queso de mano — Venezuela.",
-    "image_url": "https://picsum.photos/seed/cachapa/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=59"
   },
   {
     "id": "souvlaki",
     "label": "Pork Souvlaki",
     "description": "Greek skewers in pita with tzatziki and tomato.",
-    "image_url": "https://picsum.photos/seed/souvlaki/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=60"
   },
   {
     "id": "rendang",
     "label": "Beef Rendang",
     "description": "Slow-cooked coconut beef until dark and caramelized.",
-    "image_url": "https://picsum.photos/seed/rendang/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=61"
   },
   {
     "id": "khachapuri-imeruli",
     "label": "Imeruli Khachapuri",
     "description": "Round cheese bread from Imereti region.",
-    "image_url": "https://picsum.photos/seed/khachapuri-imeruli/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=62"
   },
   {
     "id": "causa-limeña",
     "label": "Causa Limeña",
     "description": "Layered potato terrine with lime and avocado — Peru.",
-    "image_url": "https://picsum.photos/seed/causa-lime%C3%B1a/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=63"
   },
   {
     "id": "msemen",
     "label": "Msemen",
     "description": "Moroccan square pan-fried flatbread, flaky and buttery.",
-    "image_url": "https://picsum.photos/seed/msemen/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=64"
   },
   {
     "id": "sopaipillas",
     "label": "Sopaipillas",
     "description": "Chilean fried pumpkin dough with pebre salsa.",
-    "image_url": "https://picsum.photos/seed/sopaipillas/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=65"
   },
   {
     "id": "kibbeh",
     "label": "Kibbeh",
     "description": "Lebanese bulgur and lamb croquettes, fried or baked.",
-    "image_url": "https://picsum.photos/seed/kibbeh/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=66"
   },
   {
     "id": "gallo-pinto",
     "label": "Gallo Pinto",
     "description": "Costa Rican rice and beans breakfast staple.",
-    "image_url": "https://picsum.photos/seed/gallo-pinto/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=67"
   },
   {
     "id": "zongzi",
     "label": "Zongzi",
     "description": "Sticky rice pyramids wrapped in bamboo leaves.",
-    "image_url": "https://picsum.photos/seed/zongzi/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=68"
   },
   {
     "id": "koshari",
     "label": "Koshari",
     "description": "Egyptian lentil rice pasta with spicy tomato sauce.",
-    "image_url": "https://picsum.photos/seed/koshari/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=69"
   },
   {
     "id": "pide",
     "label": "Turkish Pide",
     "description": "Boat-shaped flatbread with spiced meat and egg.",
-    "image_url": "https://picsum.photos/seed/pide/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=70"
   },
   {
     "id": "sancocho",
     "label": "Sancocho",
     "description": "Latin American hearty chicken root vegetable stew.",
-    "image_url": "https://picsum.photos/seed/sancocho/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=71"
   },
   {
     "id": "laphet-thoke",
     "label": "Laphet Thoke",
     "description": "Burmese fermented tea leaf salad — unique umami.",
-    "image_url": "https://picsum.photos/seed/laphet-thoke/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=72"
   },
   {
     "id": "khachapuri-megruli",
     "label": "Megruli Khachapuri",
     "description": "Double cheese bread with extra melted topping.",
-    "image_url": "https://picsum.photos/seed/khachapuri-megruli/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=73"
   },
   {
     "id": "tostones",
     "label": "Tostones",
     "description": "Twice-fried green plantain discs with garlic mojo.",
-    "image_url": "https://picsum.photos/seed/tostones/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=74"
   },
   {
     "id": "mole-poblano",
     "label": "Mole Poblano",
     "description": "Complex chili-chocolate sauce over turkey or chicken.",
-    "image_url": "https://picsum.photos/seed/mole-poblano/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=75"
   },
   {
     "id": "khachapuri-adjaruli",
     "label": "Adjaruli Boat Bread",
     "description": "Iconic cheese bread boat from Batumi coast.",
-    "image_url": "https://picsum.photos/seed/khachapuri-adjaruli/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=76"
   },
   {
     "id": "sfiha",
     "label": "Sfiha",
     "description": "Open-faced Lebanese meat pies with pine nuts.",
-    "image_url": "https://picsum.photos/seed/sfiha/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=77"
   },
   {
     "id": "kottbullar",
     "label": "Swedish Meatballs",
     "description": "Cream sauce, lingonberry, and mashed potatoes.",
-    "image_url": "https://picsum.photos/seed/kottbullar/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=78"
   },
   {
     "id": "khachapuri-lobiani",
     "label": "Lobiani",
     "description": "Bean-filled Georgian bread — Lent friendly.",
-    "image_url": "https://picsum.photos/seed/khachapuri-lobiani/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=79"
   },
   {
     "id": "sashimi-platter",
     "label": "Sashimi Platter",
     "description": "Assorted raw fish slices — purity of the sea.",
-    "image_url": "https://picsum.photos/seed/sashimi-platter/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=80"
   },
   {
     "id": "khachapuri-penovani",
     "label": "Penovani",
     "description": "Layered cheese bread baked in a pan.",
-    "image_url": "https://picsum.photos/seed/khachapuri-penovani/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=81"
   },
   {
     "id": "tlayudas",
     "label": "Tlayudas",
     "description": "Oaxacan giant crispy tortilla with beans and tasajo.",
-    "image_url": "https://picsum.photos/seed/tlayudas/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=82"
   },
   {
     "id": "khachapuri-chvishtari",
     "label": "Chvishtari",
     "description": "Cornbread with sulguni cheese from Svaneti.",
-    "image_url": "https://picsum.photos/seed/khachapuri-chvishtari/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=83"
   },
   {
     "id": "sarma-vegetarian",
     "label": "Vegetarian Dolma",
     "description": "Grape leaves stuffed with rice and herbs.",
-    "image_url": "https://picsum.photos/seed/sarma-vegetarian/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=84"
   },
   {
     "id": "khachapuri-kubdari",
     "label": "Kubdari",
     "description": "Svan meat-filled bread with warming spices.",
-    "image_url": "https://picsum.photos/seed/khachapuri-kubdari/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=85"
   },
   {
     "id": "tavuk-gogsu",
     "label": "Tavuk Göğsü",
     "description": "Ottoman milk pudding — yes, it includes chicken breast.",
-    "image_url": "https://picsum.photos/seed/tavuk-gogsu/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=86"
   },
   {
     "id": "khachapuri-acharuli",
     "label": "Acharuli Khachapuri",
     "description": "Another regional cheese boat variation.",
-    "image_url": "https://picsum.photos/seed/khachapuri-acharuli/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=87"
   },
   {
     "id": "sarma-sour",
     "label": "Sour Cabbage Sarma",
     "description": "Balkan winter preserve classic.",
-    "image_url": "https://picsum.photos/seed/sarma-sour/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=88"
   },
   {
     "id": "khachapuri-machakhela",
     "label": "Machakhela Bread",
     "description": "Western Georgian walnut bread tradition.",
-    "image_url": "https://picsum.photos/seed/khachapuri-machakhela/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=89"
   },
   {
     "id": "tahu-gejrot",
     "label": "Tahu Gejrot",
     "description": "Sweet soy fried tofu cubes from Cirebon.",
-    "image_url": "https://picsum.photos/seed/tahu-gejrot/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=90"
   },
   {
     "id": "khachapuri-guruli",
     "label": "Guruli Gvezeli",
     "description": "Crescent-shaped cheese bread from Guria.",
-    "image_url": "https://picsum.photos/seed/khachapuri-guruli/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=91"
   },
   {
     "id": "soto-ayam",
     "label": "Soto Ayam",
     "description": "Indonesian turmeric chicken soup with vermicelli.",
-    "image_url": "https://picsum.photos/seed/soto-ayam/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=92"
   },
   {
     "id": "khachapuri-nazuki",
     "label": "Nazuki Bread",
     "description": "Sweet Georgian bread with raisins and spices.",
-    "image_url": "https://picsum.photos/seed/khachapuri-nazuki/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=93"
   },
   {
     "id": "tostada",
     "label": "Tostada de Ceviche",
     "description": "Crispy tortilla topped with fresh seafood ceviche.",
-    "image_url": "https://picsum.photos/seed/tostada/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=94"
   },
   {
     "id": "khachapuri-puri",
     "label": "Puri Bread",
     "description": "Deep-fried Georgian bread pockets.",
-    "image_url": "https://picsum.photos/seed/khachapuri-puri/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=95"
   },
   {
     "id": "sushi-roll",
     "label": "California Roll",
     "description": "Crab, avocado, and cucumber — inside-out roll.",
-    "image_url": "https://picsum.photos/seed/sushi-roll/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=96"
   },
   {
     "id": "khachapuri-shotis",
     "label": "Shotis Puri",
     "description": "Canoe-shaped traditional Georgian bread.",
-    "image_url": "https://picsum.photos/seed/khachapuri-shotis/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=97"
   },
   {
     "id": "tapioca-crepe",
     "label": "Tapioca Crepe",
     "description": "Brazilian chewy cassava crepe with cheese filling.",
-    "image_url": "https://picsum.photos/seed/tapioca-crepe/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=98"
   },
   {
     "id": "khachapuri-mchadi",
     "label": "Mchadi",
     "description": "Georgian corn bread served with cheese.",
-    "image_url": "https://picsum.photos/seed/khachapuri-mchadi/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=99"
   },
   {
     "id": "sushi-temaki",
     "label": "Salmon Temaki",
     "description": "Hand roll cone with rice, nori, and fish.",
-    "image_url": "https://picsum.photos/seed/sushi-temaki/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=100"
   },
   {
     "id": "khachapuri-tonis",
     "label": "Tonis Puri",
     "description": "Round flatbread from Georgian toné oven.",
-    "image_url": "https://picsum.photos/seed/khachapuri-tonis/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=101"
   },
   {
     "id": "tarte-flambee",
     "label": "Tarte Flambée",
     "description": "Alsace thin crème fraîche onion bacon flatbread.",
-    "image_url": "https://picsum.photos/seed/tarte-flambee/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=102"
   },
   {
     "id": "khachapuri-lobio",
     "label": "Lobio Stew",
     "description": "Georgian kidney bean stew with herbs and walnuts.",
-    "image_url": "https://picsum.photos/seed/khachapuri-lobio/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=103"
   },
   {
     "id": "sushi-uramaki",
     "label": "Spicy Tuna Roll",
     "description": "Inside-out roll with chili mayo kick.",
-    "image_url": "https://picsum.photos/seed/sushi-uramaki/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=104"
   },
   {
     "id": "khachapuri-chakapuli",
     "label": "Chakapuli",
     "description": "Spring lamb stew with tarragon and sour plums.",
-    "image_url": "https://picsum.photos/seed/khachapuri-chakapuli/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=105"
   },
   {
     "id": "tarte-tatin",
     "label": "Tarte Tatin",
     "description": "Upside-down caramelized apple tart from France.",
-    "image_url": "https://picsum.photos/seed/tarte-tatin/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=106"
   },
   {
     "id": "khachapuri-ostri",
     "label": "Ostri",
     "description": "Spicy Georgian beef stew with ajika paste.",
-    "image_url": "https://picsum.photos/seed/khachapuri-ostri/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=107"
   },
   {
     "id": "sushi-sashimi-salmon",
     "label": "Salmon Sashimi",
     "description": "Buttery raw salmon — simple perfection.",
-    "image_url": "https://picsum.photos/seed/sushi-sashimi-salmon/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=108"
   },
   {
     "id": "khachapuri-satsivi",
     "label": "Satsivi",
     "description": "Turkey in walnut pomegranate sauce — holiday dish.",
-    "image_url": "https://picsum.photos/seed/khachapuri-satsivi/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=109"
   },
   {
     "id": "tarte-citron",
     "label": "Tarte au Citron",
     "description": "Sharp lemon curd in buttery shortcrust.",
-    "image_url": "https://picsum.photos/seed/tarte-citron/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=110"
   },
   {
     "id": "khachapuri-kharcho",
     "label": "Kharcho",
     "description": "Georgian beef soup with tkemali plum sauce.",
-    "image_url": "https://picsum.photos/seed/khachapuri-kharcho/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=111"
   },
   {
     "id": "sushi-unagi",
     "label": "Unagi Don",
     "description": "Grilled eel over rice with sweet kabayaki glaze.",
-    "image_url": "https://picsum.photos/seed/sushi-unagi/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=112"
   },
   {
     "id": "khachapuri-chikhirtma",
     "label": "Chikhirtma",
     "description": "Georgian egg-lemon chicken soup.",
-    "image_url": "https://picsum.photos/seed/khachapuri-chikhirtma/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=113"
   },
   {
     "id": "tarte-normande",
     "label": "Tarte Normande",
     "description": "Apple tart with calvados and cream.",
-    "image_url": "https://picsum.photos/seed/tarte-normande/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=114"
   },
   {
     "id": "hot-dog-nyc",
     "label": "NYC Street Hot Dog",
     "description": "Sabrett onion sauce and kraut from a gray cart.",
-    "image_url": "https://picsum.photos/seed/hot-dog-nyc/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=115"
   },
   {
     "id": "pretzel-soft",
     "label": "Soft Pretzel",
     "description": "Philadelphia mustard-dipped loop, warm and salty.",
-    "image_url": "https://picsum.photos/seed/pretzel-soft/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=116"
   },
   {
     "id": "doner-kebab",
     "label": "Döner Kebab",
     "description": "Vertical rotisserie meat in pita — Berlin midnight food.",
-    "image_url": "https://picsum.photos/seed/doner-kebab/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=117"
   },
   {
     "id": "bubble-tea",
     "label": "Brown Sugar Boba",
     "description": "Taiwanese milk tea with chewy tapioca pearls.",
-    "image_url": "https://picsum.photos/seed/bubble-tea/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=118"
   },
   {
     "id": "crepe-nutella",
     "label": "Nutella Crêpe",
     "description": "Paris street stand folded sweet crêpe.",
-    "image_url": "https://picsum.photos/seed/crepe-nutella/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=119"
   },
   {
     "id": "gelato-pistachio",
     "label": "Pistachio Gelato",
     "description": "Dense Italian ice cream from a gelateria case.",
-    "image_url": "https://picsum.photos/seed/gelato-pistachio/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=120"
   },
   {
     "id": "waffle-liege",
     "label": "Liège Waffle",
     "description": "Caramelized pearl sugar Belgian street waffle.",
-    "image_url": "https://picsum.photos/seed/waffle-liege/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=121"
   },
   {
     "id": "currywurst",
     "label": "Currywurst",
     "description": "Berlin sliced sausage with curry ketchup and fries.",
-    "image_url": "https://picsum.photos/seed/currywurst/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=122"
   },
   {
     "id": "gyro-plate",
     "label": "Gyro Plate",
     "description": "Rotisserie lamb, rice, and tzatziki — Greek-American classic.",
-    "image_url": "https://picsum.photos/seed/gyro-plate/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=123"
   },
   {
     "id": "bao-ice-cream",
     "label": "Ice Cream Bao",
     "description": "Steamed bun wrapped around black sesame ice cream.",
-    "image_url": "https://picsum.photos/seed/bao-ice-cream/400/500"
+    "image_url": "https://loremflickr.com/400/500/food?lock=124"
   }
 ]
